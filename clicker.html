@@ -1,0 +1,41 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clicker</title>
+    <link rel="stylesheet" href="clicker-style.css">
+    <!-- <link rel="icon" type="image/png" href="monster_1.png" /> -->
+    <script src="clicker-logic.js" defer></script>
+</head>
+
+<body>
+    <div class="container" id="container">
+
+        <div class="buttons">
+            <button class="restartBtn" id="restartBtn">СБРОСИТЬ</button>
+            <a href="shop.html" id="shop-link">
+                <button class="shopBtn">
+                    МАГАЗИН
+                </button>
+            </a>
+        </div>
+
+        <div class="health" id="health">
+            <div class="hpWidth" id="hpRow">
+                <p class="hp">HP:</p>
+                <p class="hp" id="hp">10</p>
+            </div>
+        </div>
+
+        <div class="coins">
+            <p>Coins :</p>
+            <p class="coin" id="money">0</p>
+        </div>
+
+        <div class="monster">
+            <img src="monster_1.png" alt="monster" id="monster" class="monsterImage">
+        </div>
+    </div>
+</body>
+
+</html>
